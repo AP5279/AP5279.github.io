@@ -487,9 +487,18 @@ summary:focus-visible {
     }
 }
 
+
 /* =========================
    EMAIL TEST POPUP
 ========================= */
+
+.popup-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}
 
 .email-popup {
     display: none;
@@ -502,7 +511,7 @@ summary:focus-visible {
     padding: 20px;
 }
 
-.email-popup:target {
+.popup-toggle:checked ~ .email-popup {
     display: flex;
 }
 
@@ -527,7 +536,21 @@ summary:focus-visible {
     margin-bottom: 25px;
 }
 
-.popup-content .button {
+.popup-content label {
+    cursor: pointer;
+    display: inline-block;
     background: #245c38;
-    color: white;
+    color: #ffffff;
+    padding: 13px 27px;
+    border-radius: 5px;
+    font-weight: bold;
 }
+
+.popup-content label:hover {
+    background: #367c49;
+}
+
+.popup-toggle:focus-visible + .email-popup {
+    outline: 3px solid #d1a94c;
+}
+
