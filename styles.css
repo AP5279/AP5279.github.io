@@ -486,3 +486,55 @@ summary:focus-visible {
         transition-duration: 0.01ms !important;
     }
 }
+
+/* Email Test link*/
+
+/* =========================
+   TEMPORARY EMAIL TEST POPUP
+========================= */
+
+.email-popup {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(0, 0, 0, 0.65);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.email-popup:target {
+    display: flex;
+}
+
+.popup-content {
+    background: #ffffff;
+    color: #243329;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 450px;
+    width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.2);
+}
+
+.popup-content h2 {
+    color: #245c38;
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.popup-content p {
+    color: #66736a;
+    margin-bottom: 25px;
+}
+
+.popup-content .button {
+    background: #245c38;
+    color: #ffffff;
+}
+
+.popup-content .button:hover {
+    background: #367c49;
+}
